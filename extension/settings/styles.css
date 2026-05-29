@@ -1,0 +1,169 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #1d1d1f;
+  background: #f5f5f7;
+  padding: 20px;
+}
+
+.settings { max-width: 600px; margin: 0 auto; }
+
+h1 { font-size: 24px; font-weight: 700; margin-bottom: 20px; color: #1d1d1f; }
+h3 { font-size: 16px; font-weight: 600; margin-bottom: 12px; color: #333; }
+
+.loading { text-align: center; padding: 40px; color: #86868b; }
+
+/* ── Tabs ── */
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 4px;
+  border-radius: 10px;
+}
+.tab {
+  flex: 1;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.tab.active {
+  background: #4CAF50;
+  color: #fff;
+}
+
+/* ── Sections ── */
+.section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+/* ── Toggle ── */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  gap: 12px;
+}
+.toggle-row:last-child { border-bottom: none; }
+
+.toggle-info { flex: 1; }
+.toggle-label { display: block; font-weight: 500; font-size: 13px; }
+.toggle-desc { display: block; font-size: 11px; color: #86868b; margin-top: 2px; }
+
+.toggle-input { display: none; }
+.toggle-slider {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  background: #ccc;
+  border-radius: 11px;
+  transition: 0.2s;
+  flex-shrink: 0;
+}
+.toggle-slider::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+.toggle-input:checked + .toggle-slider { background: #4CAF50; }
+.toggle-input:checked + .toggle-slider::after { left: 20px; }
+
+/* ── Input ── */
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f0f0;
+}
+.input-row input[type="number"] {
+  width: 70px;
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ── Expressions ── */
+.add-expression {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.expr-input { flex: 1; padding: 6px 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 13px; }
+.expr-type { padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; font-size: 12px; }
+
+.expr-list { list-style: none; margin-bottom: 12px; }
+.expr-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+.expr-item.white { background: #e8f5e9; }
+.expr-item.grey { background: #f5f5f5; }
+.expr-domain { flex: 1; font-family: monospace; }
+.expr-type-label { font-size: 11px; font-weight: 600; color: #666; }
+
+.btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn:hover { opacity: 0.85; }
+.btn:disabled { opacity: 0.4; cursor: default; }
+.btn-primary { background: #4CAF50; color: #fff; }
+.btn-secondary { background: #f0f0f0; color: #333; }
+.btn-danger { background: #ff3b30; color: #fff; }
+.btn-small { padding: 4px 8px; font-size: 11px; }
+.btn-remove { background: transparent; color: #999; }
+.btn-remove:hover { color: #ff3b30; }
+
+/* ── Import/Export ── */
+.import-export { margin-top: 20px; padding-top: 16px; border-top: 1px solid #ddd; }
+.import-export h3 { margin-bottom: 8px; }
+.import-export .btn { margin-right: 6px; margin-bottom: 6px; }
+.import-export textarea {
+  width: 100%;
+  height: 80px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 12px;
+  margin-bottom: 6px;
+  resize: vertical;
+}
+
+.muted { color: #86868b; font-size: 13px; padding: 8px 0; }

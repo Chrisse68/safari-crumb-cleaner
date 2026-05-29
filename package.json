@@ -1,0 +1,16 @@
+{
+  "name": "safari-crumb-cleaner",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "watch": "node scripts/build.js --watch",
+    "zip": "node scripts/build.js --zip",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "preact": "^10.26.0",
+    "htm": "^3.1.1"
+  }
+}
